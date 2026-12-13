@@ -53,8 +53,23 @@ The Space is a **vertical search + kinship counsel**:
 
 Λ uniqueness is **Conjecture 1** and is never a theorem.
 
+## Scope and data boundary
+
+This repository is the org-side Space slot and bind target for Ayllu Counsel, not a second product. Maskaq retrieval is described over the public 575-chunk Second Brain projection, with handles only. Clinical status and data acceptance are UNKNOWN: the excerpt does not state that the repository is not a clinical tool, that PHI or patient data are prohibited, or that inputs are synthetic-only.
+
 ## Terminal handoff (Grok in terminal)
 
 See [TERMINAL_HANDOFF.md](TERMINAL_HANDOFF.md).
 
 Estate on Hugging Face: models, datasets and Spaces are published under the [SZLHOLDINGS](https://huggingface.co/SZLHOLDINGS) org.
+
+
+
+## What this is NOT
+
+- This repository is a bind target, not a second product, and the council is not to be forked here.
+- The Space is published only by the `szl-holdings/ayllu` CI workflow `.github/workflows/hf-space.yml`, on push to that repository's `main` or by dispatch; publishing from a local checkout is not permitted.
+- The workflow fails closed without its credential and records a receipt only when the Hub commit, the RUNNING runtime SHA, and the pushed bytes all match.
+- `scripts/ayllu_occupy.py` is retired, refuses to run, and makes no Hub or network call.
+- Receipts are UNSIGNED, and the Λ-gate is fail-closed.
+- Λ uniqueness is Conjecture 1, never a theorem.
